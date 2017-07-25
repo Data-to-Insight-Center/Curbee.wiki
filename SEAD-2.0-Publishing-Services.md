@@ -25,7 +25,7 @@ SEAD enables to curate, shares and preserves/publish data via any number of repo
 
 SEAD API Documentation should be accessible through the following URL.
 
-https://seadva.d2i.indiana.edu/sead-c3pr/index.html
+http://d2i-dev.d2i.indiana.edu:8081/sead-c3pr/index.html
 
 ## Curbee
 * Simple Java based publishing pipeline, keeps track of published objects, extracts minimal metadata, forms a metadata object for DataONE harvesting and support multiple repositories
